@@ -1,17 +1,23 @@
 import './App.css'
 import { Route, Routes } from 'react-router-dom';
-import Welcome from './component/welcome';
-import Products from './component/Products';
-import ContactUs from './component/ContactUs';
+import Products from './pages/Products';
+import ContactUs from './pages/ContactUs';
+import Welcome from './pages/Welcome';
+import Header from './component/Header';
+import ProductDetails from './pages/ProductDetails';
 function App() {
 
   return (
     <div>
+      <Header/>
+      <div style={{margin: "30px 0px"}}>
       <Routes>
         <Route path={"/"} element={<Welcome />} />
-        <Route path={"/product"} element={<Products />} />
+        <Route path={"/products"} element={<Products />} />
+        <Route path={"/products/:productId"} element={<ProductDetails />} />
         <Route path={"/contact-us"} element={<ContactUs />} />
       </Routes>
+      </div>
     </div>
   )
 }
