@@ -1,0 +1,57 @@
+body{
+  margin: 0px;
+  font-family: monospace;
+  font-size: 20px;
+}
+.input-css{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin: 20px 0px;
+}
+
+.input-css input{  
+  outline: none;
+  padding: 10px 5px;
+  border: 1px solid gray;
+  border-radius: 10px;
+  background-color: rgb(136, 129, 129);
+}
+.input-css input:focus{
+    border: 1px solid gold !important;
+}  
+
+.input-css label{
+  font-weight: bold;
+  color: white;
+}
+
+.main-content{
+  background-color: black;
+  display: flex;
+  justify-content: end;
+  height: 100vh;
+}
+.contact-us-form{
+  padding: 10px 30px;
+  /* margin: 0px 10px; */
+  width: 50%;
+  margin: auto 40px;
+  border: 2px solid gold;
+  border-radius: 10px;
+}
+
+.contact-us-form button{
+  padding: 5px 15px;
+  border-radius: 5px;
+  background: transparent;
+  border: 1px solid goldenrod;
+  color: white;  
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.contact-us-form button:hover{
+  background-color: gold;
+  color: black;
+}
